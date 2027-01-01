@@ -30,7 +30,7 @@ This improves program responsiveness and timing control.
 
 ## Files Included
 - sketch.ino – Arduino source code.
-- diagram.json – Circuit diagram configuration.
+- circuit.png Circuit diagram configuration.
 - README.md – Project documentation.
 
 ## Simulation
