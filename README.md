@@ -34,7 +34,7 @@ This improves program responsiveness and timing control.
 - README.md – Project documentation.
 
 ## Simulation
-Wokwi Simulation: [Paste your Wokwi project link here]
+Wokwi Simulation: https://wokwi.com/projects/485003495739937793
 
 ## Platform
 Arduino Uno – Wokwi Simulator
